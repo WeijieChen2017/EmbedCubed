@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embedcubed"
+version = "0.1.0"
+description = "Render embedding vectors as rows of shaded cubes."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "Pillow",
+]
+
+[project.optional-dependencies]
+colormap = ["matplotlib"]
+
+[project.scripts]
+embedcubed = "embedcubed.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
